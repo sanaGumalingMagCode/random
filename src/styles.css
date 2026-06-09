@@ -1,1 +1,34 @@
 /* You can add global styles to this file, and also import other style files */
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+/* Smooth transitions */
+.btn, .card, .btn-icon {
+    transition: all 0.2s ease-in-out;
+  }
+  
+  /* Hover effect for the delete action circular button */
+  .btn-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa;
+  }
+  
+  .btn-icon:hover {
+    background-color: #ffeef0 !important;
+    transform: scale(1.05);
+  }
+  
+  /* Subtle lift on appointment cards when hovered */
+  .appointment-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.08)!important;
+  }
+  
+  /* Heavy font thickness helper */
+  .fw-black {
+    font-weight: 800;
+  }
